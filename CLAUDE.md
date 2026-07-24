@@ -5,7 +5,7 @@ Guidance for working in the `Enigma.Logging` solution.
 ## Commands
 
 - **Build:** `dotnet build Enigma.Logging.slnx`
-- **Test:** `dotnet test Enigma.Logging.slnx`
+- **Test:** `dotnet test --solution Enigma.Logging.slnx` (the MTP runner requires `--solution`)
 - **Pack:** `dotnet pack src/<Project>/<Project>.csproj -c Release`
 
 Builds are **zero-warning** — `TreatWarningsAsErrors` is on solution-wide (`Directory.Build.props`),

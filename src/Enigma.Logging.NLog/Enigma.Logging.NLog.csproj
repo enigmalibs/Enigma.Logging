@@ -1,0 +1,42 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Library</OutputType>
+    <TargetFrameworks>netstandard2.0;net8.0;net10.0</TargetFrameworks>
+    <ImplicitUsings>disable</ImplicitUsings>
+
+    <PackageId>Enigma.Logging.NLog</PackageId>
+    <Title>Enigma.Logging NLog adapter</Title>
+    <Version>1.0.0</Version>
+    <Description>Build NLog-backed Microsoft.Extensions.Logging loggers with a fluent target builder and a disposable handle.</Description>
+    <PackageTags>enigma logging nlog microsoft-extensions-logging ilogger fluent builder dotnet open-source</PackageTags>
+
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageLicenseFile>LICENSE.md</PackageLicenseFile>
+    <RepositoryUrl>https://github.com/josueclement/Enigma.Logging</RepositoryUrl>
+    <PackageProjectUrl>https://github.com/josueclement/Enigma.Logging</PackageProjectUrl>
+    <RepositoryType>git</RepositoryType>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+  </PropertyGroup>
+
+  <!-- No direct Microsoft.Extensions.* reference: MEL resolves transitively from
+       NLog.Extensions.Logging at the correct per-TFM floor (SPEC §7). A direct low pin would
+       raise NU1605 on net10.0, which TreatWarningsAsErrors turns into a build error. -->
+  <ItemGroup>
+    <PackageReference Include="NLog" />
+    <PackageReference Include="NLog.Extensions.Logging" />
+    <PackageReference Include="NLog.Database" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Enigma.Logging.Abstractions\Enigma.Logging.Abstractions.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="README.md" Pack="true" PackagePath="\" />
+    <None Include="..\..\LICENSE.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+
+</Project>
