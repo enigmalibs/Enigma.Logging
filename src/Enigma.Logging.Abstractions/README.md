@@ -5,6 +5,10 @@
 
 Shared abstractions for the Enigma.Logging provider builders.
 
+> **What's new in 1.0** — first release of the Enigma.Logging umbrella: the shared `ILoggerHandle`
+> contract. See the
+> [release notes](https://github.com/josueclement/Enigma.Logging/blob/main/RELEASENOTES.md).
+
 ## What this package is
 
 The provider-agnostic contract layer of `Enigma.Logging`. It defines the handle interfaces that
@@ -54,6 +58,14 @@ Implemented only where the provider supports flush-without-close. It too throws
 ## Supported frameworks
 
 `netstandard2.0` · `net8.0` · `net10.0`
+
+## Related packages
+
+- [`Enigma.Logging.NLog`](https://www.nuget.org/packages/Enigma.Logging.NLog) —
+  [readme](https://github.com/josueclement/Enigma.Logging/blob/main/src/Enigma.Logging.NLog/README.md)
+- [`Enigma.Logging.Serilog`](https://www.nuget.org/packages/Enigma.Logging.Serilog) —
+  [readme](https://github.com/josueclement/Enigma.Logging/blob/main/src/Enigma.Logging.Serilog/README.md)
+- [Enigma.Logging on GitHub](https://github.com/josueclement/Enigma.Logging) — the umbrella readme.
 
 ## License
 

@@ -10,6 +10,7 @@
     <Version>1.0.0</Version>
     <Description>Shared abstractions (ILoggerHandle) for the Enigma.Logging provider builders.</Description>
     <PackageTags>enigma logging abstractions ilogger microsoft-extensions-logging dotnet open-source</PackageTags>
+    <PackageReleaseNotes>Enigma.Logging.Abstractions 1.0.0 — initial release. The shared ILoggerHandle / IFlushableLoggerHandle contract implemented by the Enigma.Logging.NLog and Enigma.Logging.Serilog provider builders. See RELEASENOTES.md for the full details.</PackageReleaseNotes>
 
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <PackageLicenseFile>LICENSE.md</PackageLicenseFile>

@@ -12,6 +12,10 @@ Built on **NLog 6**. The handle implements the shared
 [`Enigma.Logging.Abstractions`](https://www.nuget.org/packages/Enigma.Logging.Abstractions) contract
 (`ILoggerHandle` / `IFlushableLoggerHandle`), so consuming code can stay provider-neutral.
 
+> **What's new in 1.0** — first release of the Enigma.Logging umbrella: NLog-backed MEL loggers via a
+> fluent target builder + DI helper. See the
+> [release notes](https://github.com/josueclement/Enigma.Logging/blob/main/RELEASENOTES.md).
+
 ## Install
 
 ```shell
@@ -246,6 +250,16 @@ Prefer the standalone builder when the logger must outlive, or exist without, a 
 
 On `netstandard2.0` and `net8.0` the effective `Microsoft.Extensions.Logging` floor is 8.0.0; on
 `net10.0` it is 10.0.0 — both resolved transitively from `NLog.Extensions.Logging`.
+
+## Related packages
+
+- [`Enigma.Logging.Abstractions`](https://www.nuget.org/packages/Enigma.Logging.Abstractions) — the
+  shared handle contract this package implements
+  ([readme](https://github.com/josueclement/Enigma.Logging/blob/main/src/Enigma.Logging.Abstractions/README.md)).
+- [`Enigma.Logging.Serilog`](https://www.nuget.org/packages/Enigma.Logging.Serilog) — the same
+  builder → handle shape on Serilog
+  ([readme](https://github.com/josueclement/Enigma.Logging/blob/main/src/Enigma.Logging.Serilog/README.md)).
+- [Enigma.Logging on GitHub](https://github.com/josueclement/Enigma.Logging) — the umbrella readme.
 
 ## License
 

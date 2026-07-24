@@ -10,6 +10,7 @@
     <Version>1.0.0</Version>
     <Description>Build NLog-backed Microsoft.Extensions.Logging loggers with a fluent target builder and a disposable handle.</Description>
     <PackageTags>enigma logging nlog microsoft-extensions-logging ilogger fluent builder dotnet open-source</PackageTags>
+    <PackageReleaseNotes>Enigma.Logging.NLog 1.0.0 — initial release. Build NLog-backed Microsoft.Extensions.Logging loggers with a fluent target builder and a disposable, flushable LoggerHandle (console/colored-console/file/database/debug targets, level-range + logger-name-pattern gating, IServiceCollection DI helper). Supersedes the retired NLogLoggerBuilder package (new identity, no upgrade path). See RELEASENOTES.md for the full details.</PackageReleaseNotes>
 
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <PackageLicenseFile>LICENSE.md</PackageLicenseFile>
