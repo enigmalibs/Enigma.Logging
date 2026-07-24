@@ -12,7 +12,7 @@ Row order is the intended build order — `/build` surfaces the topmost `TODO` f
 | FEATURE-5A79 | Solution scaffolding & shared config (git init, slnx, props, resources, root docs) | DONE | docs/plan/FEATURE-5A79.md |
 | FEATURE-5C7B | Enigma.Logging.Abstractions (ILoggerHandle / IFlushableLoggerHandle) | DONE | docs/plan/FEATURE-5C7B.md |
 | FEATURE-4AF5 | Enigma.Logging.NLog + Enigma.Logging.NLog.UnitTests             | DONE   | docs/plan/FEATURE-4AF5.md   |
-| FEATURE-3C3D | Enigma.Logging.Serilog + Enigma.Logging.Serilog.UnitTests       | TODO   | docs/plan/FEATURE-3C3D.md   |
+| FEATURE-3C3D | Enigma.Logging.Serilog + Enigma.Logging.Serilog.UnitTests       | DONE   | docs/plan/FEATURE-3C3D.md   |
 | FEATURE-0C65 | Release preparation & NuGet publish runbook (v1.0.0 ×3)         | TODO   | docs/plan/FEATURE-0C65.md   |
 
 ## Sequencing & dependencies

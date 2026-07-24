@@ -2,8 +2,10 @@
   <Folder Name="/src/">
     <Project Path="src/Enigma.Logging.Abstractions/Enigma.Logging.Abstractions.csproj" />
     <Project Path="src/Enigma.Logging.NLog/Enigma.Logging.NLog.csproj" />
+    <Project Path="src/Enigma.Logging.Serilog/Enigma.Logging.Serilog.csproj" />
   </Folder>
   <Folder Name="/tests/">
     <Project Path="tests/Enigma.Logging.NLog.UnitTests/Enigma.Logging.NLog.UnitTests.csproj" />
+    <Project Path="tests/Enigma.Logging.Serilog.UnitTests/Enigma.Logging.Serilog.UnitTests.csproj" />
   </Folder>
 </Solution>

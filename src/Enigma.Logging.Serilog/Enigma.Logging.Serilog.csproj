@@ -1,0 +1,47 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Library</OutputType>
+    <TargetFrameworks>netstandard2.0;net8.0;net10.0</TargetFrameworks>
+    <ImplicitUsings>disable</ImplicitUsings>
+
+    <PackageId>Enigma.Logging.Serilog</PackageId>
+    <Title>Enigma.Logging Serilog adapter</Title>
+    <Version>1.0.0</Version>
+    <Description>Build Serilog-backed Microsoft.Extensions.Logging loggers with a fluent sink builder and a disposable handle.</Description>
+    <PackageTags>enigma logging serilog microsoft-extensions-logging ilogger fluent builder dotnet open-source</PackageTags>
+
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageLicenseFile>LICENSE.md</PackageLicenseFile>
+    <RepositoryUrl>https://github.com/josueclement/Enigma.Logging</RepositoryUrl>
+    <PackageProjectUrl>https://github.com/josueclement/Enigma.Logging</PackageProjectUrl>
+    <RepositoryType>git</RepositoryType>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+  </PropertyGroup>
+
+  <!-- No direct Microsoft.Extensions.* reference: MEL resolves transitively from
+       Serilog.Extensions.Logging (floor 9.0.0 on every TFM) and IConfiguration from
+       Serilog.Settings.Configuration (SPEC §7). The snapshot's direct 8.0.0 pins are deliberately
+       dropped — they would raise NU1605 against that floor, which TreatWarningsAsErrors turns into
+       a build error. -->
+  <ItemGroup>
+    <PackageReference Include="Serilog" />
+    <PackageReference Include="Serilog.Extensions.Logging" />
+    <PackageReference Include="Serilog.Settings.Configuration" />
+    <PackageReference Include="Serilog.Sinks.Console" />
+    <PackageReference Include="Serilog.Sinks.File" />
+    <PackageReference Include="Serilog.Sinks.Debug" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Enigma.Logging.Abstractions\Enigma.Logging.Abstractions.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="README.md" Pack="true" PackagePath="\" />
+    <None Include="..\..\LICENSE.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+
+</Project>
