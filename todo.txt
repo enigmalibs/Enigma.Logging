@@ -1,0 +1,34 @@
+## Goal
+
+I have old projects NLogLoggerBuilder and SerilogLoggerBuilder in /home/jo/Dev.
+I want to restructurate and merge those projects into this solution (Enigma.Logging).
+WARNING: the last changes made in those projects may be in other branches, their current filesystem may not represent their "latest" state. You'll need to pull/checkout/whatever branches to examine everything you need.
+
+## Important
+
+I will give you resources and the codebases above and I want you to embed everything you need for the plans (maybe in files next to the plans) so you will not need those files anymore to generate what's needed.
+
+## Resources
+
+The important resources for this new repository are the following files in /home/jo/Dev/resources:
+
+- .gitignore
+- .gitattributes
+- .editorconfig
+
+## Structure and git
+
+- Init a git repository with branch named 'main'
+- Create a Enigma.Logging slnx, a /src directory, a /tests directory and a /docs directory
+- Add the gitignore, gitattributes and editorconfig
+- Add Directory.Build.props, Directory.Packages.props and global.json files to handle projects cleanly and in a centralized way
+- Add empty README.md, LICENSE.md and RELEASENOTES.md files
+- Create the projects Enigma.Logging.NLog and Enigma.Logging.Serilog in /src
+- Create the projects Enigma.Logging.NLog.UnitTests and Enigma.Logging.Serilog.UnitTests in /tests with xunit v3
+
+## Plans
+
+Create the plans (roadmap + features plans) for everything from the start to end product ready to go on nuget.
+I do not need a one-to-one code, if you think some things could be redesigned (but with the same goal), don't hesitate to suggest me.
+This way, I will be able to take the /docs directory with me at another location to make you build the solution from A to Z (be sure you embed everything you'll need)
+
