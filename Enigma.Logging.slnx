@@ -1,4 +1,6 @@
 <Solution>
-  <Folder Name="/src/" />
+  <Folder Name="/src/">
+    <Project Path="src/Enigma.Logging.Abstractions/Enigma.Logging.Abstractions.csproj" />
+  </Folder>
   <Folder Name="/tests/" />
 </Solution>
