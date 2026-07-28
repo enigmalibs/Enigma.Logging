@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <!-- xUnit v3 test projects are executables on Microsoft.Testing.Platform -->
+    <OutputType>Exe</OutputType>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <!-- LangVersion/Nullable/TreatWarningsAsErrors inherited from Directory.Build.props -->
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="xunit.v3" />
+    <!-- BuildLoggerFromConfiguration test builds an in-memory IConfiguration -->
+    <PackageReference Include="Microsoft.Extensions.Configuration" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Enigma.Logging.Serilog\Enigma.Logging.Serilog.csproj" />
+  </ItemGroup>
+
+</Project>

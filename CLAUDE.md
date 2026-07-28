@@ -5,8 +5,9 @@ Guidance for working in the `Enigma.Logging` solution.
 ## Commands
 
 - **Build:** `dotnet build Enigma.Logging.slnx`
-- **Test:** `dotnet test Enigma.Logging.slnx`
-- **Pack:** `dotnet pack src/<Project>/<Project>.csproj -c Release`
+- **Test:** `dotnet test --solution Enigma.Logging.slnx` (the MTP runner requires `--solution`)
+- **Pack:** `dotnet pack src/<Project>/<Project>.csproj -c Release` (all three libraries publish
+  together at one version — follow `docs/RELEASE.md` for a real release; never tag or push yourself)
 
 Builds are **zero-warning** — `TreatWarningsAsErrors` is on solution-wide (`Directory.Build.props`),
 so any warning (including code-style and NU16xx) fails the build. Tests use the **MTP-native**
@@ -37,4 +38,5 @@ route `ILogger<T>` through the handle's provider.
   - **`Enigma.Logging.Serilog`** — Serilog adapter; depends on and implements the abstractions.
 
 All three ship at 1.0.0. Multi-target `netstandard2.0;net8.0;net10.0` (libraries); test projects
-target `net10.0`. Full build spec: `docs/reference/SPEC.md`; work tracked in `docs/roadmap.md`.
+target `net10.0`. Full build spec: `docs/reference/SPEC.md`; work tracked in `docs/roadmap.md`;
+release runbook: `docs/RELEASE.md`.

@@ -1,4 +1,5 @@
-**Status:** TODO · Single-phase · Suggested build branch `feature/feature-3c3d-serilog-adapter`
+**Status:** DONE · Single-phase · Built on branch `feature/feature-3c3d-serilog-adapter` ·
+Completion record: `docs/done/FEATURE-3C3D.md`
 
 # FEATURE-3C3D — Enigma.Logging.Serilog + Enigma.Logging.Serilog.UnitTests
 

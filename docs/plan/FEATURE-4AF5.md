@@ -1,4 +1,4 @@
-**Status:** TODO · Single-phase · Suggested build branch `feature/feature-4af5-nlog-adapter`
+**Status:** DONE · Single-phase · Suggested build branch `feature/feature-4af5-nlog-adapter`
 
 # FEATURE-4AF5 — Enigma.Logging.NLog + Enigma.Logging.NLog.UnitTests
 
