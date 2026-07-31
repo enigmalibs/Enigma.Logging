@@ -1,6 +1,7 @@
-# FEATURE-0C65 — Release preparation & NuGet publish runbook (v1.0.0 ×3)
+**Status:** DONE · Single-phase · Built on branch `feature/feature-0c65-release-prep` ·
+Completion record: `docs/done/FEATURE-0C65.md`
 
-**Status:** TODO · Single-phase · Suggested build branch `feature/feature-0c65-release-prep`
+# FEATURE-0C65 — Release preparation & NuGet publish runbook (v1.0.0 ×3)
 
 ## Objective
 
@@ -296,31 +297,31 @@ It has no dependents.
 A testable checklist (this is documentation/packaging work with **no new product code**; DoD 1–2 are
 met by the Release build/test/pack + inspection of D6, stated explicitly):
 
-- [ ] All three library csprojs confirmed against SPEC §11: `<Version>1.0.0</Version>`; TFMs
+- [x] All three library csprojs confirmed against SPEC §11: `<Version>1.0.0</Version>`; TFMs
       `netstandard2.0;net8.0;net10.0` (unchanged); packed `README.md` + `LICENSE.md`;
       `GenerateDocumentationFile` on; symbols on (`snupkg`); `GeneratePackageOnBuild` off.
-- [ ] `<PackageReleaseNotes>` present in each of the three library csprojs, mirroring that package's
+- [x] `<PackageReleaseNotes>` present in each of the three library csprojs, mirroring that package's
       `RELEASENOTES.md` section and ending `See RELEASENOTES.md for the full details.` (D2)
-- [ ] `RELEASENOTES.md` has exactly three `## Enigma.Logging.<pkg> v1.0.0 Release Notes` sections; the
+- [x] `RELEASENOTES.md` has exactly three `## Enigma.Logging.<pkg> v1.0.0 Release Notes` sections; the
       NLog and Serilog sections each carry the SPEC §7 Compatibility/MEL-floor note (NLog 8/8/10;
       Serilog 9 uniform + the stated reason); all three describe the public surface and the
       supersede-old-package note. (D3)
-- [ ] All four READMEs finalized: NuGet + License badges, "What's new in 1.0" callout, correct
+- [x] All four READMEs finalized: NuGet + License badges, "What's new in 1.0" callout, correct
       supported-TFMs line (`netstandard2.0`, `net8.0`, `net10.0`), cross-links, and no residual old
       type/package names. (D4)
-- [ ] `docs/RELEASE.md` present, filled for the three packages (solution `Enigma.Logging.slnx`,
+- [x] `docs/RELEASE.md` present, filled for the three packages (solution `Enigma.Logging.slnx`,
       default branch `main`, bare `X.Y.Z` tag, per-package pack/push lines, Abstractions pushed first).
-- [ ] `dotnet build Enigma.Logging.slnx -c Release` completes with **zero warnings** (DoD 1). (D6.1)
-- [ ] `dotnet test Enigma.Logging.slnx -c Release` is **green** (DoD 2; no new tests — this is
+- [x] `dotnet build Enigma.Logging.slnx -c Release` completes with **zero warnings** (DoD 1). (D6.1)
+- [x] `dotnet test Enigma.Logging.slnx -c Release` is **green** (DoD 2; no new tests — this is
       docs/packaging, verified by pack + inspection). (D6.2)
-- [ ] `dotnet pack -c Release` produces **3 nupkg + 3 snupkg**; each nupkg inspected to carry correct
+- [x] `dotnet pack -c Release` produces **3 nupkg + 3 snupkg**; each nupkg inspected to carry correct
       id/`version=1.0.0`/release-notes metadata, embedded `README.md` + `LICENSE.md`, and the SPEC §7
       dependency floors. (D6.3–4)
-- [ ] The pack/tag/push runbook is **printed, not run**, with the explicit "skill prints / user runs"
+- [x] The pack/tag/push runbook is **printed, not run**, with the explicit "skill prints / user runs"
       statement, bare `1.0.0` tag, and `main` branch. (D7)
-- [ ] All version surfaces agree at **1.0.0**: three csproj `<Version>`, three `<PackageReleaseNotes>`,
+- [x] All version surfaces agree at **1.0.0**: three csproj `<Version>`, three `<PackageReleaseNotes>`,
       three `RELEASENOTES.md` sections, README callouts.
-- [ ] **DoD 3–5:** every criterion above met; `docs/roadmap.md` row and this plan's header flipped to
+- [x] **DoD 3–5:** every criterion above met; `docs/roadmap.md` row and this plan's header flipped to
       `DONE`; completion doc `docs/done/FEATURE-0C65.md` written (per `dev-workflow`), recording that
       there was no product code to build/test and how pack + inspection verified the release.
 
